@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #EFECE1;
+  --color-olive: #9BA17B;
+  --color-softPink: #E899A8;
+  --color-darkText: #3D4035;
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}
